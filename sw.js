@@ -9,7 +9,7 @@ const FONT = PREFIX + 'font-v1';
 const TIMEOUT_MS = 3000;
 const abs = f => new URL(f, self.registration.scope).href;
 const PAGES = ['./', 'index.html'].map(abs);       // 公開のしかたで名前が変わるので、ある分だけ保存する
-const FILES = PAGES.concat(['config.js'].map(abs));
+const FILES = PAGES.concat(['config.js', 'maruo-opening.js', 'maruo-ranking.js'].map(abs));
 
 self.addEventListener('install', e => e.waitUntil((async () => {
   const cache = await caches.open(APP);
